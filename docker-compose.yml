@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  safetrack:
+    build: .
+    container_name: safetrack-app
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      - FASTAPI_HOST=0.0.0.0
+      - FASTAPI_PORT=8000
+      - FASTAPI_ENV=production
+      - CORS_ORIGINS=*
+      - ENABLE_2FA=false
+    volumes:
+      - ./uploads:/app/uploads
+      - ./serviceAccountKey.json:/app/serviceAccountKey.json:ro

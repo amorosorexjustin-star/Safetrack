@@ -1,0 +1,251 @@
+/**
+ * SafeTrack Unified Authentication Design System
+ * Extracted from gizmo.css + index.html
+ * Colegio de Montalban - Student Discipline & Welfare Portal
+ */
+
+/* ======================================================== */
+/* WCAG AA SEMANTIC HCI COLOR TOKENS                        */
+/* ======================================================== */
+:root, [data-theme="dark"], body[data-theme="dark"] {
+  --bg: #030610;
+  --surface: #0c1425;
+  --surface-raised: #141f36;
+  --surface-hover: #1a2744;
+  --border: #1e293b;
+  --border-muted: #16233b;
+  --text: #E8EEF7;
+  --text-muted: #A9B4C6;
+  --text-subtle: #748297;
+  --accent: #2563eb;
+  --accent-hover: #3b82f6;
+  --accent-light: rgba(37, 99, 235, 0.15);
+  --success: #059669;
+  --success-text: #34d399;
+  --warning: #d97706;
+  --warning-text: #fbbf24;
+  --danger: #dc2626;
+  --danger-text: #f87171;
+}
+
+[data-theme="light"], body[data-theme="light"] {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-raised: #f1f5f9;
+  --surface-hover: #e2e8f0;
+  --border: #cbd5e1;
+  --border-muted: #e2e8f0;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-subtle: #64748b;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-light: #eff6ff;
+  --success: #047857;
+  --success-text: #065f46;
+  --warning: #b45309;
+  --warning-text: #92400e;
+  --danger: #b91c1c;
+  --danger-text: #991b1b;
+}
+
+/* ======================================================== */
+/* SPLIT SCREEN & MODERN AUTH HELPERS (FROM GIZMO.CSS)      */
+/* ======================================================== */
+@media (min-width: 48rem) {
+  .md\:grid-cols-\[1\.1fr_0\.9fr\] {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+  .md\:p-16 {
+    padding: 4rem;
+  }
+}
+.bg-blue-600 { background-color: #2563eb; }
+.hover\:bg-blue-500:hover { background-color: #3b82f6; }
+.bg-slate-900\/60 { background-color: rgba(15, 23, 42, 0.6); }
+.border-slate-800 { border-color: #1e293b; }
+.border-slate-700 { border-color: #334155; }
+.from-blue-400 { --tw-gradient-from: #60a5fa; }
+.via-teal-300 { --tw-gradient-via: #5eead4; }
+.to-emerald-400 { --tw-gradient-to: #34d399; }
+.bg-gradient-to-r { background-image: linear-gradient(to right, var(--tw-gradient-stops)); }
+.bg-clip-text { -webkit-background-clip: text; background-clip: text; }
+.text-transparent { color: transparent; }
+
+/* Admin Demo & Alert Styles */
+.border-blue-500\/30 { border-color: rgba(59, 130, 246, 0.3); }
+.bg-blue-500\/10 { background-color: rgba(59, 130, 246, 0.1); }
+.hover\:bg-blue-500\/20:hover { background-color: rgba(59, 130, 246, 0.2); }
+.text-blue-400 { color: #60a5fa; }
+.text-rose-400 { color: #fb7185; }
+.border-rose-500\/30 { border-color: rgba(244, 63, 94, 0.3); }
+.bg-rose-500\/10 { background-color: rgba(244, 63, 94, 0.1); }
+
+/* ======================================================== */
+/* LOGIN SCREEN PALETTE (FROM GIZMO.CSS)                    */
+/* ======================================================== */
+.bg-\[\#050914\] { background-color: #050914; }
+.border-\[\#101b2f\] { border-color: #101b2f; }
+.bg-\[\#0b1324\] { background-color: #0b1324; }
+.border-\[\#16233b\] { border-color: #16233b; }
+.bg-\[\#091020\] { background-color: #091020; }
+.bg-\[\#03060e\] { background-color: #03060e; }
+.bg-\[\#080d1a\] { background-color: #080d1a; }
+.hover\:bg-\[\#0c1426\]:hover { background-color: #0c1426; }
+.bg-\[\#2563eb\] { background-color: #2563eb; }
+.hover\:bg-blue-600:hover { background-color: #1d4ed8; }
+.bg-\[\#0f172a\] { background-color: #0f172a; }
+.border-\[\#1e293b\] { border-color: #1e293b; }
+.focus\:border-blue-500:focus { border-color: #3b82f6; }
+.text-blue-500 { color: #3b82f6; }
+.max-w-\[380px\] { max-width: 380px; }
+.grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lg\:text-\[40px\] { font-size: 40px; line-height: 1.15; }
+.lg\:text-\[42px\] { font-size: 42px; line-height: 1.15; }
+.my-auto { margin-top: auto; margin-bottom: auto; }
+.border-slate-100 { border-color: #f1f5f9; }
+.shadow-xl { box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); }
+
+/* ======================================================== */
+/* HCI & ACCESSIBILITY (WCAG 2.1 AA/AAA) UNIVERSAL STYLES   */
+/* ======================================================== */
+:focus-visible {
+  outline: 2px solid #2563eb !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.25) !important;
+}
+
+[data-theme="dark"] :focus-visible,
+body[data-theme="dark"] :focus-visible,
+.dark :focus-visible {
+  outline: 2px solid #60a5fa !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.35) !important;
+}
+
+button,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+.st-btn {
+  min-height: 40px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border-width: 0 !important;
+}
+
+.sr-only:focus,
+.focus\:not-sr-only:focus {
+  position: fixed !important;
+  top: 12px !important;
+  left: 12px !important;
+  z-index: 99999 !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 10px 18px !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  clip: auto !important;
+  white-space: normal !important;
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Segmented Sub-Tabs for Separate Sign In vs Create Account Portals */
+.st-submode-switcher {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 6px !important;
+  margin-bottom: 18px !important;
+  padding: 3px !important;
+  border-radius: 10px !important;
+  background-color: #F8FAFC !important;
+  border: 1px solid #E2E8F0 !important;
+}
+
+.st-submode-btn {
+  padding: 7px 10px !important;
+  min-height: 36px !important;
+  border-radius: 8px !important;
+  border: 1px solid transparent !important;
+  background: transparent !important;
+  color: #475569 !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.15s ease !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+
+.st-submode-btn:hover:not(.active) {
+  color: #0F172A !important;
+  background-color: rgba(15, 23, 42, 0.04) !important;
+}
+
+.st-submode-btn.active {
+  background-color: #FFFFFF !important;
+  color: #1D4ED8 !important;
+  border-color: #CBD5E1 !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06) !important;
+}
+
+.st-auth-notice {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 10px !important;
+  padding: 10px 12px !important;
+  border-radius: 10px !important;
+  font-size: 0.74rem !important;
+  line-height: 1.45 !important;
+  margin-bottom: 14px !important;
+  background-color: #EFF6FF !important;
+  border: 1px solid #BFDBFE !important;
+  color: #1E3A8A !important;
+}
+
+.st-auth-notice--protected {
+  background-color: #F5F3FF !important;
+  border-color: #DDD6FE !important;
+  color: #5B21B6 !important;
+}
+
+.st-auth-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(244, 63, 94, 0.1);
+  border: 1px solid rgba(244, 63, 94, 0.35);
+  font-size: 0.75rem;
+  color: #BE123C;
+  margin-bottom: 14px;
+}
+
+.st-auth-error.hidden {
+  display: none !important;
+}
+
